@@ -1,5 +1,9 @@
 [
   {
+    "checked_at": "2026-12-01T08:23:43+03:00",
+    "channel": "server"
+  },
+  {
     "checked_at": "2026-12-01T08:13:43+03:00",
     "channel": "server"
   },
